@@ -1,10 +1,10 @@
 {
-  "temperature": 18.8,
-  "humidity": 57,
-  "rain_probability": 4,
-  "metar_wdir": 130,
+  "temperature": 15.1,
+  "humidity": 73,
+  "rain_probability": 3,
+  "metar_wdir": 120,
   "metar_wspd": 6,
-  "updated_at": "14:37",
-  "updated_epoch": 1795898246,
+  "updated_at": "19:38",
+  "updated_epoch": 1795916309,
   "anim_count": 1
 }
